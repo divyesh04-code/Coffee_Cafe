@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Café</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#FAF7F2] text-gray-800 scroll-smooth">
+
+<!-- Navbar -->
+<nav class="bg-[#3E2723] text-white fixed w-full z-50 shadow">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold tracking-wide">☕ Coffee Café</h1>
+
+    <ul class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+      <li><a href="#home" class="hover:text-amber-300">Home</a></li>
+      <li><a href="#why" class="hover:text-amber-300">Why Us</a></li>
+      <li><a href="#products" class="hover:text-amber-300">Coffee</a></li>
+      <li><a href="#gallery" class="hover:text-amber-300">Gallery</a></li>
+      <li><a href="#contact" class="hover:text-amber-300">Contact</a></li>
+    </ul>
+
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <!-- Mobile -->
+  <div id="mobile-menu" class="hidden bg-[#4E342E] md:hidden">
+    <ul class="flex flex-col text-center py-4 space-y-4">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#products">Coffee</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="h-screen bg-[url('https://images.unsplash.com/photo-1509042239860-f550ce710b93')] bg-cover bg-center flex items-center">
+  <div class="bg-black/60 w-full h-full flex items-center">
+    <div class="max-w-3xl mx-auto text-center text-white px-6" data-aos="fade-up">
+      <h2 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+        Crafted Coffee<br>For Real Moments
+      </h2>
+      <p class="text-lg mb-10">
+        Premium beans, cozy atmosphere, unforgettable taste
+      </p>
+      <a href="#products" class="bg-amber-600 hover:bg-amber-700 transition px-8 py-4 rounded-full text-lg">
+        View Menu
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section id="why" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-16" data-aos="fade-up">Why Choose Us</h2>
+
+    <div class="grid md:grid-cols-3 gap-12">
+      <div data-aos="fade-up" class="bg-white rounded-2xl p-10 shadow hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold mb-4">Premium Beans</h3>
+        <p>Ethically sourced, roasted to perfection.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="150" class="bg-white rounded-2xl p-10 shadow hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold mb-4">Expert Baristas</h3>
+        <p>Every cup crafted with passion.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="300" class="bg-white rounded-2xl p-10 shadow hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold mb-4">Warm Ambience</h3>
+        <p>A place to relax, work, and connect.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="bg-[#EFE6D8] py-24">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-16" data-aos="fade-up">Our Signature Coffee</h2>
+
+    <div class="grid md:grid-cols-3 gap-12">
+      <div data-aos="zoom-in" class="bg-white rounded-2xl p-10 shadow hover:scale-105 transition">
+        <h3 class="text-2xl font-bold">Espresso</h3>
+        <p class="my-4">Strong & intense</p>
+        <span class="font-semibold">$3.00</span>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="150" class="bg-white rounded-2xl p-10 shadow hover:scale-105 transition">
+        <h3 class="text-2xl font-bold">Cappuccino</h3>
+        <p class="my-4">Creamy & rich</p>
+        <span class="font-semibold">$4.50</span>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="300" class="bg-white rounded-2xl p-10 shadow hover:scale-105 transition">
+        <h3 class="text-2xl font-bold">Latte</h3>
+        <p class="my-4">Smooth & balanced</p>
+        <span class="font-semibold">$4.00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-16" data-aos="fade-up">Our Space</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+      <div data-aos="fade-up" class="relative group overflow-hidden rounded-2xl">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+          Fresh Brew
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="150" class="relative group overflow-hidden rounded-2xl">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+          Latte Art
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="300" class="relative group overflow-hidden rounded-2xl">
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0"
+             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+          Café Vibes
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-[#3E2723] text-white py-24">
+  <div class="max-w-xl mx-auto px-6 text-center" data-aos="fade-up">
+    <h2 class="text-4xl font-bold mb-10">Get In Touch</h2>
+    <form class="space-y-4">
+      <input class="w-full p-4 rounded text-black" placeholder="Name">
+      <input class="w-full p-4 rounded text-black" placeholder="Email">
+      <textarea class="w-full p-4 rounded text-black" placeholder="Message"></textarea>
+      <button class="bg-amber-600 hover:bg-amber-700 transition px-8 py-4 rounded-full">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-white text-center py-6">
+  © 2026 Coffee Café. Crafted with ☕
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+</script>
+
+</body>
+</html>
